@@ -6,7 +6,16 @@ Replit is a good place if you want to host your small sized projects and code in
 
 > There's a limitation with the free version of Replit that free repls stop running automatically after a few minutes of inactivity (no traffic), it is very frustrating since web apps need to stay online 24/7 or they're useless. GOOD NEWS! for those who can't purchase or don't want to purchase the paid version, I'll introduce you to a method by which you can stop the repl from falling asleep and keep your web app online as long as possible. THANK YOU `rayanfer32` on GitHub for introducing this method.
 
-NOW LET'S GET INTO BUSINESS ~
+## Check the startup command
+
+If the console reports that it cannot open `main.py`, check the working directory before changing any Telegram settings. The entry point is [app/__main__.py](../app/__main__.py). From the project root (the directory containing `app/` and `repl-config/`), use:
+
+```sh
+python repl-config/run-repl.py
+```
+
+The [setup script](run-repl.py) checks the required environment variables and starts `python -m app` after setup. If you copied the script into the root to match the [sample configuration](.replit), the command is `python run-repl.py` instead. Keep session strings and API credentials out of screenshots and commits.
+
 
 ## [1] Fork The Repository On Github
 
